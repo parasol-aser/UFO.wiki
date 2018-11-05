@@ -1,1 +1,1 @@
-Welcome to the UFO wiki!
+Here is [a simple tutorial](/parasol-aser/UFO/wiki/UFO-Tutorial) to run UFO on pbzip2
