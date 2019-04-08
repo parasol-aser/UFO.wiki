@@ -1,4 +1,11 @@
 Tested on Mac OSX 10.11.5 and Clang/LLVM-7.0
+### Dependencies and Things You Might Need
+* `build-essentials (cmake, make, etc)`
+* `python`
+* `java`
+* `gcc-multilib`
+* `libcxxabi`
+* `lsb`
 
 ### Install UFO (may take a couple of hours)
 
