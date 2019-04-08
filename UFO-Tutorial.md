@@ -14,9 +14,11 @@ mkdir build
 cd build
 cmake -G "Unix Makefiles" ../llvm
 make -j8
-export PATH=./bin:$PATH
+export PATH="$PATH:$your_llvm_build$/bin"
 cd ..
 ```
+note: if you getting `Permission denied (publickey)`, add your ssh key to your github account.
+
 ### Install z3 (may take an hour)
 ```
 git clone https://github.com/Z3Prover/z3.git
