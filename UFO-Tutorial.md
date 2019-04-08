@@ -6,6 +6,7 @@ Tested on Mac OSX 10.11.5 and Clang/LLVM-7.0
 * `gcc-multilib`
 * `libcxxabi`
 * `lsb`
+* `bzip2`
 
 ### Install UFO (may take a couple of hours)
 
