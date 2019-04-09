@@ -26,6 +26,7 @@ export PATH="$PATH:$your_llvm_build$/bin"
 cd ..
 ```
 note: if you getting `Permission denied (publickey)`, add your ssh key to your github account.
+note2: when exporting using `~/$your_llvm_build$` might not resolve in OS X. Use `/Users/user/$your_llvm_build$` instead
 
 ### Install z3 (may take an hour)
 ```
