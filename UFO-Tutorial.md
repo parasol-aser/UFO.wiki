@@ -1,4 +1,5 @@
-Tested on Mac OSX 10.11.5 and Clang/LLVM-7.0
+**The following is a simple tutorial to run UFO on pbzip2**
+(Tested on Mac OSX 10.11.5 and Clang/LLVM-7.0):
 ### Dependencies and Things You Might Need
 * `build-essentials (cmake, make, etc)`
 * `python`
