@@ -1,1 +1,15 @@
-Here is [a simple tutorial](/parasol-aser/UFO/wiki/UFO-Tutorial) to run UFO on pbzip2
+## Introduction
+**UFO (Use-After-Free Finder Optimal)** is a dynamic analysis tool used to predictively detect *concurrent* use-after-free vulnerabilities. The UFO tracing library is implemented on top of ThreadSanitizer(TSan)[1] and the offline analysis Java tool uses Z3[2].
+
+UFO consists of two main phases: **online program tracing** and **offline trace analysis**. To clarify, the usage of UFO looks as follows: First, we build LLVM[3] containing our TSan module. This will create an executable, `clang`(among many other things), which is a C/C++ compiler. When we use the flag `-fsanitize=thread` with `clang` to compile a program, clang will instrument the compiled code to include instrumented functions (more on this later). Thus, with our modified TSan module, running our newly compiled program should generate execution traces for each thread. We then feed these execution traces to the offline analyzer, which will build and solve constraints to detect UAFs.
+
+For technical details, please read our ICSE '18 paper[4], and cite it if you used our resource.
+
+## References
+[1] https://github.com/google/sanitizers/wiki/ThreadSanitizerCppManual
+
+[2] https://github.com/Z3Prover/z3
+
+[3] http://llvm.org/
+
+[4] https://parasol.tamu.edu/people/jeff/academic/ufo.pdf
