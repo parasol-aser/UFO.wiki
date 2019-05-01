@@ -7,9 +7,9 @@ For technical details, please read our ICSE '18 paper[4], and cite it if you use
 
 ## Contents
 
-1. [Structure](https://github.com/parasol-aser/UFO/wiki/(1)-Structure)
-2. [ThreadSanitizer Overview](https://github.com/parasol-aser/UFO/wiki/(2)-ThreadSanitizer-Overview)
-3. [UFO Tracing In-Depth](https://github.com/parasol-aser/UFO/wiki/(3)-UFO-Tracing-In-Depth)
+1. [Structure](https://github.com/parasol-aser/UFO/wiki/1.-Structure)
+2. [ThreadSanitizer Overview](https://github.com/parasol-aser/UFO/wiki/2.-ThreadSanitizer-Overview)
+3. [UFO Tracing In-Depth](https://github.com/parasol-aser/UFO/wiki/3.-UFO-Tracing-In-Depth)
 
 ## References
 [1] https://github.com/google/sanitizers/wiki/ThreadSanitizerCppManual
