@@ -39,6 +39,9 @@ make
 sudo make install
 cd ..
 ```
+### Create test.tar
+Before you can run the test script, you need to first create a .tar archive to use as a target for pbzip2. For convenience, a test.tar file has been added, which contains the UFO paper in pdf format. However, any test file may be used.
+
 ### Run on pbzip2 (pretty fast)
 ```
 cd test/pbzip2-0.9.4
