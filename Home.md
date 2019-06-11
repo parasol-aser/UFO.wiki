@@ -18,6 +18,6 @@ For technical details, please read our ICSE '18 paper [5], and cite it if you us
 
 [3] http://llvm.org/
 
-[4] https://en.wikipedia.org/wiki/Instrumentation
+[4] https://en.wikipedia.org/wiki/Instrumentation_(computer_programming)
 
 [5] https://parasol.tamu.edu/people/jeff/academic/ufo.pdf
